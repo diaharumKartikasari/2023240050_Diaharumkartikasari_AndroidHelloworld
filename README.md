@@ -1,0 +1,2 @@
+# 2023240050_Diaharumkartikasari_AndroidHelloworld
+saya belajar membuat helloworld belajar awal mencoding menggunakan aplikasi ini
